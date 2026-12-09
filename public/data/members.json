@@ -127,6 +127,13 @@
       "about": "We are Glencore, one of the world’s largest global diversified natural resource companies and a major producer and marketer of more than 60+ commodities that advance everyday life.\n\nFounded in the 1970s as a trading company, we have grown to become a major producer and marketer of commodities with around 140,000 employees and contractors and a strong footprint in over 30+ countries in both established and emerging regions for natural resources.\n\nGlencore's customers are principally industrial consumers, such as those in the automotive, steel, power generation, battery manufacturing and oil sectors. We also provide financing, logistics and other services to producers and consumers of commodities.\n\nOur Purpose is to responsibly source the commodities that advance everyday life. We want to bring about long-term growth and opportunity for all our stakeholders, including customers, shareholders, employees, and the communities and countries in which we operate.\n\nPeople are at the heart of our business. That’s why we prioritise safety at all our assets; why we seek to minimise our impacts on the environment and communities; and why we aim to attract employees who strive to be leaders in their field."
     },
     {
+      "name": "Global Consolidated Contractors International Ltd",
+      "sector": "Construction",
+      "logoUpload": "/images/gcc-logo-new.jpg",
+      "website": "https://www.gcc-intl.com/",
+      "about": "Global Consolidated Contractors International Ltd. (GCC), established in the United Kingdom in 2003, is a turnkey contractor for construction, reconstruction, and modernization projects, with headquarters in London, UK and satellite offices in the United States, and the Middle East & North Africa (MENA) regions.\n\nGCC International Ltd is a registered United Nations vendor with experience in working with UNDP, UNOPS and UN WOMEN on development projects throughout Africa. In addition, GCC is also a registered contractor and supplier with the United States Department of Defence (DoD) with a track history of collaboration with the U.S. Army Corp of Engineers and the United States Department of State (DoS)\n\nGCC proudly holds several ISO certifications: ISO 9001 and ISO 14001. We also have OHSAS 18001 for occupational health & safety in addition to being certified by TRACE International."
+    },
+    {
       "name": "Gulfsands Petroleum Plc",
       "sector": "Energy",
       "logo": "https://lbbc.glueup.com/resources/public/images/logo/200x100/8fbac080-bc89-4663-ac94-e881c7faa603.png",
@@ -155,6 +162,13 @@
       "about": "Certified Public Accountants"
     },
     {
+      "name": "LH Severus Investment Partner",
+      "sector": "Investment",
+      "logoUpload": "/images/LH Severus Logo.png",
+      "website": "https://www.libyaholdings.com",
+      "about": "LHS was founded in 2011 to capitalize on the emerging investment opportunities that developed in Libya following the revolution and that are still developing today.\n\nWe help facilitate the growth and development of commercial enterprise in Libya by forming strategic partnerships with international and domestic companies in targeted industry sectors, including oil & gas, infrastructure and financial services. \n\nThe focus of activities for LHS has been in providing its commercial partners with the local knowledge, network of contacts, operational support and seed capital for co-investments that will be required to create and grow successful enterprises in Libya."
+    },
+    {
       "name": "METLEN Energy & Metals SA",
       "sector": "Energy",
       "logo": "https://lbbc.glueup.com/resources/public/images/logo/200x100/22c436eb-fe60-4f4b-91df-2012736ad49b.png",
@@ -162,7 +176,14 @@
       "about": "METLEN is a global industrial and energy company with a leading position in the metals and energy sectors, focused on sustainable development and the circular economy."
     },
     {
-      "name": "North south global sl",
+      "name": "Murzuq Oil Services Limited",
+      "sector": "Energy",
+      "logoUpload": "/images/Murzuq Oil Services Logo.png",
+      "website": "https://murzuqoilservices.co.uk",
+      "about": "Murzuq Oil Services Limited’s purpose is to advise and support the NOC and its affiliates in their mission to develop Libya’s energy assets for the advancement of Libya and its citizens."
+    },
+    {
+      "name": "North South Global sl",
       "sector": "Energy",
       "logo": "https://lbbc.glueup.com/resources/public/images/logo/200x100/15dbe389-51a6-4cac-9c9f-3a46400455f9.png",
       "website": "https://nsglobl.com/"
@@ -277,6 +298,9 @@
       "logo": "https://lbbc.glueup.com/resources/public/images/logo/200x100/f1a99921-921d-49d3-aa37-81acbddad67c.png",
       "website": "https://www.zahaflaw.com/",
       "about": "Zahaf & Partners Law Firm is a full-service independent law firm based in Tripoli, Libya. We specialize in advising multinationals, corporations, and financial institutions and governmental entities on all legal aspects of investing and doing business in Libya.Our team of 1 partners and 8 fee earners are trained both locally and internationally and are fully conversant in English, Arabic and French.The firm prides itself on its in-depth understanding of cross-border cultural and business practices and on providing a commercial problem-solving approach to its legal services.Our sector capability in Libya combines the firm’s in-depth knowledge of the local markets with an understanding of our clients’ businesses. We take a proactive, commercial approach by assembling teams from our practice groups with deep experience in the following sectors:– Aviation and Defense– Construction– Education– Health Care and Pharmaceuticals– Heavy Industries– Information Technology– Insurance– Media and Entertainment– Mining and Metals– Oil and Gas– Real Estate and Urban Development– Telecommunications– Textiles– Transport– Utilities– Non-governmental organizations.STRUCTUREOur firm is ideally placed to advice on high profile and high value complex transactions and we routinely work on cross-border and international transactions. Our full-service capabilities are supported by five core practice groups:– Corporate and M&A– Finance and Projects– Capital Markets– Commercial– Dispute ResolutionWORKING WITH YOU LOCALLYZahaf & Partners Law Firm is in good standing before all competent judicial, administrative and regulatory authorities in Libya."
+    },
+    {
+      "name": "Global Consolidated Contractors International Ltd"
     }
   ],
   "corporate": [
@@ -586,7 +610,7 @@
       "sector": "Marketing, Advertising & Public Relations",
       "logo": "https://lbbc.glueup.com/resources/public/images/logo/200x100/bdb4f8a0-5567-4f0a-b7e2-ca449f0485b8.png",
       "website": "https://www.legacy.ly",
-      "about": "Legacy Marketing & PR specializes in delivering corporate services tailored to the Libyan market. Our strength lies in navigating complexity with strategic intelligence, leveraging industry insights to craft customized marketing and PR strategies that resonate. Serving as a pivotal bridge, we connect local Libyan businesses with global opportunities, fostering mutually beneficial relationships and delivering measurable results.Our client-centric approach addresses your specific challenges, ensuring solutions tailored to your industry. We provide strategic insights that shape industry conversations, positioning our clients as influential thought leaders. With a commitment to offering a competitive advantage, Legacy Marketing & PR guarantees a legacy of lasting success for our valued clients."
+      "about": "Legacy Marketing & PR specializes in delivering corporate services tailored to the Libyan market.\n\nOur strength lies in navigating complexity with strategic intelligence, leveraging industry insights to craft customized marketing and PR strategies that resonate. Serving as a pivotal bridge, we connect local Libyan businesses with global opportunities, fostering mutually beneficial relationships and delivering measurable results.\n\nOur client-centric approach addresses your specific challenges, ensuring solutions tailored to your industry. We provide strategic insights that shape industry conversations, positioning our clients as influential thought leaders. With a commitment to offering a competitive advantage, Legacy Marketing & PR guarantees a legacy of lasting success for our valued clients."
     },
     {
       "name": "Leptis Business Services Limited",
@@ -594,13 +618,6 @@
       "logo": "https://lbbc.glueup.com/resources/public/images/logo/200x100/58127db0-51e7-4cd1-9bdc-83ea6e716496.png",
       "website": "https://www.linkedin.com/company/leptis-business-services/about",
       "about": "Leptis Business Services provides business advisory services and consulting to international companies seeking to establish their presence and develop business opportunities in Libya.Our services are backed by valuable local knowledge, a wide network range and expert understanding of the Libyan market and environment. We can deliver comprehensive market reports, business intelligence, market entry strategies and provide the vital information needed for you to succeed when entering Libya.Leptis can quickly identify and evaluate potential opportunities, connect you with key public and private stakeholders, and support building relationships with reliable local partners.Services we offer:1. Consulting – Expert guidance and advice on Libya through ongoing support.2. Market Analysis – In-depth research on local market and specific industries in Libya.3. Market Strategies – Support with developing a customised market entry plan.4. Business Development and Planning – Support in identifying opportunities and evaluating potential investments in Libya."
-    },
-    {
-      "name": "LH Severus Investment Partner",
-      "sector": "Other",
-      "logo": "https://lbbc.glueup.com/resources/public/images/logo/200x100/08ea34fd-27b5-418b-9a35-23dd0319e796.png",
-      "website": "https://www.libyaholdings.com",
-      "about": "Facilitating the growth and developmentof commercial enterprise in LibyaWe help facilitate the growth and development of commercial enterprise in Libya by forming strategic partnerships with international and domestic companies in targeted industry sectors, including oil & gas, infrastructure and financial services.The focus of activities for LHS has been in providing its commercial partners with the local knowledge, network of contacts, operational support and seed capital for co-investments that will be required to create and grow successful enterprises in Libya."
     },
     {
       "name": "Libya United Security",
