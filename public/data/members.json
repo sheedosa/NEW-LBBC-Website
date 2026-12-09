@@ -479,6 +479,12 @@
       "about": "Top ten, global digital health transformation specialist"
     },
     {
+      "name": "Consultation & Development Group CDG",
+      "sector": "Environmental Services",
+      "website": "https://www.cdglibya.com/",
+      "about": "At CDG Libya, we specialize in providing exceptional engineering consulting services tailored to the industrial and petroleum sectors. Our team is committed to delivering innovative solutions, ensuring operational efficiency, and supporting our clients in achieving sustainable growth. With a wealth of experience and expertise in the field, we take pride in our ability to meet the unique challenges faced by our industries."
+    },
+    {
       "name": "Daedalus Metrec Consulting",
       "sector": "Energy",
       "about": "Our principal has many many years experience as a Petroleum Engineer working in the Middle East both on shore and offshore for a major Oil Company. He has extensive contacts in the European and Chinese Commodity Industry and can facilitate direct Swaps such as Oil for Beef or Direct Export of Base Metals or Chemicals. These can be by direct sale via by Euro or Yen or other systems by agreement."
@@ -503,6 +509,13 @@
       "logo": "https://lbbc.glueup.com/resources/public/images/logo/200x100/456d4504-fec5-4a02-aa1a-473c47977a14.png",
       "website": "https://www.en-services.com",
       "about": "Environment Services is a consultancy company primarily based in Tripoli, but also active in the United Kingdom. Utilising sophisticated monitoring equipment and practices, ES provides collection and assessment of high quality data and develops environmental impact assessments and management solutions for industrial clients. ES aims to raise awareness of all aspects of pollution control and mitigation, maintaining the highest international standards in the quality of collected data and employing best practices in its operations."
+    },
+    {
+      "name": "Essar Oil UK Limited",
+      "sector": "Oil & Gas",
+      "logoUpload": "/images/Essar_Oil_UK_430.webp",
+      "website": "https://www.eetfuels.com",
+      "about": "Essar is one of the leading downstream energy companies in the UK, with a clear focus on providing an outstanding performance today as well as investing in a low carbon future.\n\nEET Fuels is the trading name for Essar Oil (UK) Limited."
     },
     {
       "name": "ESSURA Limited",
@@ -599,9 +612,16 @@
       "about": "- A leading distributor of medical devices in Malta looking for British Investors for expansion into the Libyan Market.- A GMP-ready site is available in Malta for British Pharma clients or exports in relation the North African Market"
     },
     {
-      "name": "Legacy",
+      "name": "LEEN ELECTRIC LTD",
+      "sector": "Energy",
+      "logoUpload": "/images/LEEN Electric Logo.webp",
+      "website": "https://leenelectricltd.com/",
+      "about": "Leen Electric Ltd is a UK engineering and procurement company providing electrical, mechanical, oil & gas, renewable energy, and building services solutions. We specialize in engineering consultancy, technical procurement, and the supply of industrial equipment, supporting infrastructure and energy projects across the UK, Europe, and North Africa."
+    },
+    {
+      "name": "LEGACY Marketing & PR",
       "sector": "Marketing, Advertising & Public Relations",
-      "logo": "https://lbbc.glueup.com/resources/public/images/logo/200x100/bdb4f8a0-5567-4f0a-b7e2-ca449f0485b8.png",
+      "logoUpload": "/images/Legacy logo-06.svg",
       "website": "https://www.legacy.ly",
       "about": "Legacy Marketing & PR specializes in delivering corporate services tailored to the Libyan market.\n\nOur strength lies in navigating complexity with strategic intelligence, leveraging industry insights to craft customized marketing and PR strategies that resonate. Serving as a pivotal bridge, we connect local Libyan businesses with global opportunities, fostering mutually beneficial relationships and delivering measurable results.\n\nOur client-centric approach addresses your specific challenges, ensuring solutions tailored to your industry. We provide strategic insights that shape industry conversations, positioning our clients as influential thought leaders. With a commitment to offering a competitive advantage, Legacy Marketing & PR guarantees a legacy of lasting success for our valued clients."
     },
@@ -613,7 +633,7 @@
       "about": "Leptis Business Services provides business advisory services and consulting to international companies seeking to establish their presence and develop business opportunities in Libya.Our services are backed by valuable local knowledge, a wide network range and expert understanding of the Libyan market and environment. We can deliver comprehensive market reports, business intelligence, market entry strategies and provide the vital information needed for you to succeed when entering Libya.Leptis can quickly identify and evaluate potential opportunities, connect you with key public and private stakeholders, and support building relationships with reliable local partners.Services we offer:1. Consulting – Expert guidance and advice on Libya through ongoing support.2. Market Analysis – In-depth research on local market and specific industries in Libya.3. Market Strategies – Support with developing a customised market entry plan.4. Business Development and Planning – Support in identifying opportunities and evaluating potential investments in Libya."
     },
     {
-      "name": "Libya United Security",
+      "name": "Libya United Security (LUS)",
       "sector": "Security & Investigations",
       "logo": "https://lbbc.glueup.com/resources/public/images/logo/200x100/73b8bd1e-e315-4a9c-956b-2e875e6f104e.png",
       "website": "https://www.lus-group.com",
@@ -662,6 +682,13 @@
       "sector": "Oil & Gas",
       "website": "https://millerandlents.com/",
       "about": "Miller and Lents have served in the oil and gas industry with trusted upstream insights and reservoir evaluation since 1948. Headquartered in Houston, Texas, our team provides reliable, independent analysis to clients across the globe. Every project we perform is backed by our history of excellence and unparalleled client service. Our accomplished staff includes many oil and gas veterans who have decades of experience in the field. They joined M&L from major oil companies like BP, Chevron, and ExxonMobil, as well as many large independents. The firm’s interdisciplinary team includes petroleum engineers, petroleum geologists, geophysicists, and economists. Their diverse expertise allows us to provide a multifaceted technical approach bolstered by on-the-ground experience.Miller & Lents’ energy transition expertise enables us to support clients in the areas of carbon capture, utilization and storage (CCUS) and Energy Storage. M&L provides support in the areas of ESG and susteinability reporting including Scope 1 and 2."
+    },
+    {
+      "name": "Montfort Communications",
+      "sector": "Public Relations & Communications",
+      "logoUpload": "/images/Monfort Communications Logo.webp",
+      "website": "https://montfort.london/",
+      "about": "Montfort is an award-winning reputation management consultancy, delivering data-driven strategic advice to the world’s leading companies, individuals and organisations."
     },
     {
       "name": "MS Risk Limited",
@@ -829,6 +856,13 @@
       "about": "RSK is Europe's largest privately owned environmental and sustainability consultancy and a leading integrated multidisciplinary environmental, engineering and technical services provider."
     },
     {
+      "name": "Sahel Wadi Ghan Oil Service Company",
+      "sector": "Energy",
+      "logoUpload": "/images/Sahel Wadi Logo.png",
+      "website": "https://www.swg.ly",
+      "about": "Sahl Wadi Ghan Oil Services Company was established in 2014 in Libya and is a Libyan-registered company operating in accordance with the applicable laws and regulations governing companies and commercial activities in Libya.\n\nThe company specializes in providing a wide range of oil and gas services, as well as heavy transportation, engineering services, and energy solutions. Through its experience and professional capabilities, the company aims to provide reliable and high-quality services to clients operating in the Libyan oil, gas, infrastructure, and energy sectors.\n\nOur Main Areas of Activity\n- Oil & Gas Services: Provision of specialized services and support to oil and gas companies and related projects.\n- Heavy Transportation: Heavy-duty transportation, logistics, and transportation support for oil, gas, construction, and industrial projects.\n- Engineering Services: Engineering, technical, construction, maintenance, and project-support activities.\n- Renewable Energy: Development and implementation of clean-energy solutions, including solar energy projects.\n- Solar Power Systems: Supply, installation, commissioning, and maintenance of solar power stations and related electrical systems.\n- Industrial & Technical Support: Providing technical and operational support for companies and projects in Libya.\n\nRegistration and Qualifications\n\nSahl Wadi Ghan Oil Services Company is registered with the relevant Libyan authorities and operates as a legally established company in Libya. The company is also registered within the relevant supplier and contractor databases used by companies operating in the Libyan market.\n\nThe company has also been registered/qualified among trusted companies with the National Oil Corporation (NOC), supporting its ability to participate in oil and gas-related projects and provide services to entities operating within the Libyan oil sector.\n\nOur Commitment\n\nSahl Wadi Ghan Oil Services Company is committed to maintaining high standards of quality, safety, reliability, professionalism, and operational efficiency. The company seeks to build long-term partnerships with local and international companies and contribute to the development of Libya's oil, gas, infrastructure, and renewable-energy sectors.\n\nWith its experience since 2014, diversified areas of activity, and commitment to professional standards, the company continues to develop its capabilities and expand its services to meet the evolving needs of the Libyan market."
+    },
+    {
       "name": "Sail Consulting",
       "sector": "Other",
       "logo": "https://lbbc.glueup.com/resources/public/images/logo/200x100/598a4b66-d96f-4208-955c-06fba2930098.png",
@@ -841,6 +875,13 @@
       "logo": "https://lbbc.glueup.com/resources/public/images/logo/200x100/529c9821-e6cf-4f18-836a-25c92c5194b7.png",
       "website": "https://www.septimiussecurity.com/",
       "about": "We at SEPTIMIUS SECURITY are committed to providing the highest level of security service enabling our clients to focus on their business objectives. The SEPTIMIUS approach to security is based on the specific threats to your organization – avoiding a one-size fits all approach which can over-burden an organization. Our threat led, integrated approach to security has been developed over years, and is founded on our guiding principle that risk-taking is essential for success. Our experience and proven competence operating within military, government and private security sector guarantees that we go beyond your needs across geographies and security spectrum. Our primary purpose is to provide a quality service delivered on time and in accordance with strict guidelines insuring our client is safe and informed in an age of ever-changing risk and connectivity."
+    },
+    {
+      "name": "SHABOUB ALKHAIR CO. LTD",
+      "sector": "Food & Beverage",
+      "logoUpload": "/images/SHABOUB ALKHAIR CO. LTD Logo.webp",
+      "website": "https://www.shaboubalkhair.com/#en-index",
+      "about": "Shaboub AlKhair Company is a Libyan import business specialising in food products, meat and livestock. The company also has its own brand, Al Sahm.\n\nWith a focus on meeting the needs of the local market, the company connects suppliers with customers by bringing a range of essential food products into Libya. Its work is guided by a commitment to dependable sourcing, responsible trade and supporting the availability of food products for communities across the country."
     },
     {
       "name": "SHEARGOLD LIMITED",
@@ -991,13 +1032,6 @@
       "logo": "https://lbbc.glueup.com/resources/public/images/logo/200x100/b1c6aafd-0ac3-49f0-8fb0-468acbce529c.png",
       "website": "https://www.3dengineeringsurveys.com",
       "about": "Our Laser Scanning to As-Built Digital Twin service captures precise point cloud data using advanced laser scanning. Data is visualized via Leica Truviews and AVEVA Bubble Views, then converted into intelligent 3D models with AVEVA E3D Design. We update P&IDs, isometrics, and digitize 2D docs. Integrated with AVEVA Digital Twin, it boosts efficiency, visibility, and reduces downtime, driving smarter plant operations."
-    },
-    {
-      "name": "SHABOUB ALKHAIR CO. LTD",
-      "sector": "Food & Beverage",
-      "logoUpload": "/images/SHABOUB ALKHAIR CO. LTD Logo.webp",
-      "website": "https://www.shaboubalkhair.com/#en-index",
-      "about": "Shaboub AlKhair Company is a Libyan import business specialising in food products, meat and livestock. The company also has its own brand, Al Sahm.\n\nWith a focus on meeting the needs of the local market, the company connects suppliers with customers by bringing a range of essential food products into Libya. Its work is guided by a commitment to dependable sourcing, responsible trade and supporting the availability of food products for communities across the country."
     }
   ]
 }
