@@ -658,13 +658,6 @@
       "about": "Since 1957 MEES has been publishing an industry-leading weekly analysis of the region’s oil and gas developments. MEES’ focus on the Middle East makes it one of the only resources to give a complete state-of-play and forward outlook for a region vital to energy security."
     },
     {
-      "name": "Middle East Association",
-      "sector": "International Trade & Development",
-      "logo": "https://lbbc.glueup.com/resources/public/images/logo/200x100/5df5cc92-9cd6-47a7-a325-8ba11bae937f.png",
-      "website": "https://www.the-mea.com/",
-      "about": "The Middle East Association (MEA) is the UK’s leading business and policy forum promoting trade, investment, and diplomatic engagement with the Middle East and North Africa.OverviewFounded in 1961, the MEA is an independent, not-for-profit membership organization based in London, dedicated to fostering trade, education, investment, and cultural understanding between the UK and the MENA region. It serves as a platform for high-level dialogue among government officials, business leaders, diplomats, and academics, creating a neutral space for strategic discussions and collaboration."
-    },
-    {
       "name": "Miller and Lents",
       "sector": "Oil & Gas",
       "website": "https://millerandlents.com/",
@@ -998,6 +991,13 @@
       "logo": "https://lbbc.glueup.com/resources/public/images/logo/200x100/b1c6aafd-0ac3-49f0-8fb0-468acbce529c.png",
       "website": "https://www.3dengineeringsurveys.com",
       "about": "Our Laser Scanning to As-Built Digital Twin service captures precise point cloud data using advanced laser scanning. Data is visualized via Leica Truviews and AVEVA Bubble Views, then converted into intelligent 3D models with AVEVA E3D Design. We update P&IDs, isometrics, and digitize 2D docs. Integrated with AVEVA Digital Twin, it boosts efficiency, visibility, and reduces downtime, driving smarter plant operations."
+    },
+    {
+      "name": "SHABOUB ALKHAIR CO. LTD",
+      "sector": "Food & Beverage",
+      "logoUpload": "/images/SHABOUB ALKHAIR CO. LTD Logo.webp",
+      "website": "https://www.shaboubalkhair.com/#en-index",
+      "about": "Shaboub AlKhair Company is a Libyan import business specialising in food products, meat and livestock. The company also has its own brand, Al Sahm.\n\nWith a focus on meeting the needs of the local market, the company connects suppliers with customers by bringing a range of essential food products into Libya. Its work is guided by a commitment to dependable sourcing, responsible trade and supporting the availability of food products for communities across the country."
     }
   ]
 }
