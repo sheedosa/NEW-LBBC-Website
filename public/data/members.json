@@ -36,6 +36,13 @@
       "about": "Anzar Property Investors Limited is an expanding family-run business that owns and manages a property portfolio. It is a property investment company that maintains a strong record and delivery of consistent results in buy-to-let business through buying, renovating, and renting properties. The company works with many stakeholders in the UK such as banks, solicitors, estate agents to achieve its business goals. We have applied our core principles on purchasing the best deals from on and off-market properties, whilst adding value through refurbishments to minimise risk and maximise returns for long-term sustainable growth. The main business within Anzar focuses on four main activities which are investment and development, operations and marketing, finance and accounting, and IT management."
     },
     {
+      "name": "ARUP",
+      "sector": "Civil Engineering",
+      "logoUpload": "/images/CHAMPION-LOGO-ARUP.png",
+      "website": "https://www.arup.com",
+      "about": "Arup is an independent firm of designers, planners, engineers, consultants and technical specialists working across every aspect of today’s built environment. Together we help clients solve their most complex challenges, turning exciting ideas into tangible reality as we strive to find a better way to shape a better world.\n\nFrom almost 100 offices around the globe, Arup’s 13,500 staff deliver innovative projects worldwide. In property, infrastructure or consulting, the firm is committed to delivering the highest quality work on projects as diverse as Marina Bay Sands in Singapore to High Speed Rail in the UK or the Øresund Link between Denmark and Sweden."
+    },
+    {
       "name": "BACB",
       "sector": "Banking",
       "logo": "https://lbbc.glueup.com/resources/public/images/logo/200x100/f426027f-57b4-4786-a14e-dcd9b383fbf0.png",
@@ -414,13 +421,6 @@
       "about": "Black Rock is a specialized oil services company delivering high-quality technical and operational support to the oil and gas industry. Our core services include equipment maintenance, field logistics, and safety solutions. We are dedicated to operational efficiency, innovative practices, and sustainable performance across all our projects"
     },
     {
-      "name": "British Embassy Libya",
-      "sector": "Government Relations",
-      "logo": "https://lbbc.glueup.com/resources/public/images/logo/200x100/27e45452-c8b9-42ae-8b10-8571f6f6688b.png",
-      "website": "https://www.gov.uk/world/organisations/british-embassy-tripoli",
-      "about": "The British Embassy in Tripoli maintains and develops relations between the UK and Libya.Our mission is to support Libya in becoming a stable, secure and prosperous state. Our teams in Libya cover a range of issues, including diplomatic engagement; education and culture; security and defence; trade and investment; climate change and energy; and development assistance."
-    },
-    {
       "name": "Capricorn Energy",
       "sector": "Oil & Gas",
       "logo": "https://lbbc.glueup.com/resources/public/images/logo/200x100/38e8832a-0598-492c-936d-d9246d2afde4.png",
@@ -471,12 +471,6 @@
       "logo": "https://lbbc.glueup.com/resources/public/images/logo/200x100/ce164d96-2306-4952-926c-806232f713cd.png",
       "website": "https://www.dawnthrive.co.uk",
       "about": "Dawnthrive Limited is a supply chain management specialist that focuses on the provision of high-quality products and services to government, commercial and military customers worldwide. Sectors supported include oil and gas, medical, petrochemical, construction and retail in more than 70 countries.We are proud to be an ISO 9001:2015 accredited company, with a proven track record of consistently exceeding our customers’ expectations and fulfilling their needs. We have the experience and expertise to meet complex and fluctuating demands.We have a meticulous safety programme, strict quality control and vast experience in handling hazardous goods and licensable materials. Our dedicated team will take care of all aspects of the supply chain management process to ensure that goods reach the destination on time."
-    },
-    {
-      "name": "Department for Business and Trade (DBT)",
-      "sector": "Other",
-      "logo": "https://lbbc.glueup.com/resources/public/images/logo/200x100/f5daff19-f740-4a4a-b4a6-dbf8e9c30392.png",
-      "about": "We are the department for economic growth. We support businesses to invest, grow and export, creating jobs and opportunities across the country.DBT is a ministerial department, supported by 19 agencies and public bodies."
     },
     {
       "name": "Emirates National Oil Company - UK Branch",
@@ -542,12 +536,6 @@
       "about": "INSURANCE BROKERS SPECIALISING IN LIBYA - MEDICAL & ENERGY/MARINE"
     },
     {
-      "name": "Global  Consolidated Contractors International Ltd",
-      "sector": "Construction",
-      "logo": "https://lbbc.glueup.com/resources/public/images/logo/200x100/2d54e490-0cc2-4f20-912d-4029a1f04cac.png",
-      "website": "https://www.gcc-intl.com/"
-    },
-    {
       "name": "Horizon Engage",
       "sector": "Business Consulting",
       "about": "Above ground risk advisory"
@@ -598,12 +586,6 @@
       "logo": "https://lbbc.glueup.com/resources/public/images/logo/200x100/797c3cc2-d177-456f-8f95-248be8a50b13.png",
       "website": "https://www.kryptonchemists.com",
       "about": "- A leading distributor of medical devices in Malta looking for British Investors for expansion into the Libyan Market.- A GMP-ready site is available in Malta for British Pharma clients or exports in relation the North African Market"
-    },
-    {
-      "name": "LBBC",
-      "sector": "Other",
-      "logo": "https://lbbc.glueup.com/resources/public/images/logo/200x100/78e84664-7221-4064-922d-5aacf3a089a2.png",
-      "about": "We are solely a trade promotion organisation. Our mission is to promote, facilitate and improve bilateral trade and business relations between the UK and Libya.In doing so, we must retain and protect our status as an apolitical and neutral organisation that does not comment, engage or interfere in the political affairs of either nation.The LBBC is a non-political business association established in 2004 to promote business relations and commercial activity between the British and Libyan business communities. We achieve this primarily through the provision of trade development initiatives and networking opportunities for our Council and Corporate Members, which include some of the UK’s leading corporations and represent every major industrial sector.The LBBC team includes former British Ambassadors to Tripoli, UK-based Libyan professionals, and company directors with specialist knowledge of general trading conditions and specific market sectors within Libya. We work with the British and Libyan authorities and with other key public and private sector organisations in the two countries to monitor political and economic developments and to support bilateral trade and investment activity.Some of the LBBC’s traditional activities in support of trade and investment between the UK and Libya have, since 2014, been curtailed somewhat due to the intensification of internal divisions and conflict. These will resume when unity and stability are restored. But in the meantime, we maintain our strong commitment to the bilateral business relationship and we continue to play an active and constructive role."
     },
     {
       "name": "Legacy",
