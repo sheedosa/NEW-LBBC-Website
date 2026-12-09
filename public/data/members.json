@@ -1,6 +1,20 @@
 {
   "council": [
     {
+      "name": "Ajwad Almohrekat",
+      "sector": "Automotive",
+      "logoUpload": "/images/اجود المحركات.png",
+      "website": "https://www.kia.ly/",
+      "about": "Ajwad Al Maharrikat is the official and exclusive distributor of Kia in Libya. The company is a leading automotive provider, offering a wide range of Kia vehicles along with comprehensive after-sales services, including authorized maintenance and genuine spare parts. Committed to quality, reliability, and customer satisfaction, the company delivers professional services that meet Kia's global standards while providing innovative mobility solutions across Libya."
+    },
+    {
+      "name": "Alarabia Cargo Ltd",
+      "sector": "Logistics",
+      "logoUpload": "/images/al-arabia-cargo-logo-1-2048x458.webp",
+      "website": "https://alarabiacargo.com/",
+      "about": "We are a full-service logistics provider headquartered in Manchester, United Kingdom, delivering comprehensive transportation and supply chain solutions across the globe. Our operations span air, sea, land, and rail, supported by value-added services such as warehousing, customs clearance, and end-to-end supply chain management.\n\nWhat truly distinguishes us is our depth of experience, service excellence, and advanced technology integration—enabling us to provide reliable, efficient, and cost-effective logistics solutions tailored to meet each client’s specific requirements.\n\nWe proudly offer a wide range of services from the UK to destinations worldwide — and vice versa:\n1. International Freight Forwarding (Air, Sea, Land)\n2. Customs Clearance\n3. Warehousing & Distribution\n4. Door-to-Door and DDU/DDP Shipments\n5. Project Cargo & Break Bulk\n6. Temperature-Controlled and Pharmaceutical Logistics\n7. Automotive, Personal Effects & Diplomatic Shipments\n8. Europe Overland Transport – Dry & Reefer\n9. Marine Insurance & Special Equipment Handling\n10. Military & Government Logistics Support\n11. Second-hand Container Sales\n\nWith nationwide coverage across England, Wales, and Scotland, we ensure fast, secure, and dependable logistics solutions throughout the UK and beyond.\n\nWe are also proud to be members of the WCA Network and Iata Membership – Manchester Office, Member ID: 122481."
+    },
+    {
       "name": "ALFA Holding Group",
       "sector": "Healthcare",
       "logo": "https://lbbc.glueup.com/resources/public/images/logo/200x100/216c1dba-14ec-45ec-85e0-11fd4db01608.png",
@@ -50,11 +64,11 @@
       "about": "With operations in Europe, North and South America, Australasia, Asia and Africa, we deliver energy solutions across the world. Discover bp and what makes us 'who we are'Website https://www.bp.com"
     },
     {
-      "name": "CGG Services UK LTD",
-      "sector": "Energy",
-      "logo": "https://lbbc.glueup.com/resources/public/images/logo/200x100/e6cb4643-86e2-4933-a830-0fc9100f4fe8.png",
-      "website": "https://www.viridiengroup.com/",
-      "about": "Viridien, formerly known as CGG, is a global leader in advanced technology, digital solutions, and Earth data—driving innovation at the intersection of science and sustainability. With over 90 years of heritage, beginning as Compagnie Générale de Géophysique (CGG), we remain at the forefront of subsurface understanding and geoscience advancement.In 2004, CGG was awarded exclusive rights by Libya’s National Oil Corporation (NOC) to carry out a comprehensive seismic survey across Libya’s entire offshore acreage. This landmark program included 2D seismic, gravimetric, and magnetic data acquisition spanning approximately 38,000 km of both licensed and open blocks. It resulted in the first large-scale, high-resolution offshore seismic dataset acquired in Libya in more than two decades—laying the foundation for the country’s renewed offshore exploration efforts.Today, as Viridien, we look forward to returning to Libya to support the next phase of energy development. Through our cutting-edge digital platforms, Earth data solutions, and proven expertise, we are committed to unlocking the full exploration potential of Libya’s onshore and offshore basins—responsibly and sustainably.As a UK based company, we are hoping to be active participants in Libya British Business Council's activities to promote trade."
+      "name": "Buro Happold",
+      "sector": "Civil Engineering",
+      "logoUpload": "/images/Buro-Happold_2020-Logo_RGB_jpg.jpg",
+      "website": "https://www.burohappold.com",
+      "about": "We are an international, integrated consultancy of engineers, designers and advisors. For over 50 years, we have built an unrivalled reputation by delivering creative, value-led solutions for the benefit of people, places and planet.\n\nDescribed by our clients as ‘passionate’, ‘innovative’ and ‘collaborative’, Buro Happold is synonymous with the delivery of exceptionally complex projects on every continent, working with the world’s leading architectural practices and organisations, such as the United Nations, UNESCO and C40 Cities.\n\nThrough our global community of driven, world-leading engineering, advisory and design professionals, we are acting to address major challenges in an ever-evolving world."
     },
     {
       "name": "Consolidated Contractors (UK) Ltd",
@@ -106,6 +120,13 @@
       "about": "Expertise Consultancy offers the comprehensive capabilities and Deep industry knowledge necessary to help you operate in the most fluid and complex scenarios within such a fragile environment. We use a consultative approach to operational, logistics and security in Libya.At Expertise Consultancy, we combine our insights and skills to transform your processes and strategies, and in turn, provide you with a unique operating capability in a challenging environment. we are proud to utilise our unique capabilities within Libya to be able to provide our clients with turnkey security and logistical solutions."
     },
     {
+      "name": "Glencore Energy UK Ltd",
+      "sector": "Energy",
+      "logoUpload": "/images/Glencore Logo.png",
+      "website": "https://www.glencore.com/who-we-are/at-a-glance",
+      "about": "We are Glencore, one of the world’s largest global diversified natural resource companies and a major producer and marketer of more than 60+ commodities that advance everyday life.\n\nFounded in the 1970s as a trading company, we have grown to become a major producer and marketer of commodities with around 140,000 employees and contractors and a strong footprint in over 30+ countries in both established and emerging regions for natural resources.\n\nGlencore's customers are principally industrial consumers, such as those in the automotive, steel, power generation, battery manufacturing and oil sectors. We also provide financing, logistics and other services to producers and consumers of commodities.\n\nOur Purpose is to responsibly source the commodities that advance everyday life. We want to bring about long-term growth and opportunity for all our stakeholders, including customers, shareholders, employees, and the communities and countries in which we operate.\n\nPeople are at the heart of our business. That’s why we prioritise safety at all our assets; why we seek to minimise our impacts on the environment and communities; and why we aim to attract employees who strive to be leaders in their field."
+    },
+    {
       "name": "Gulfsands Petroleum Plc",
       "sector": "Energy",
       "logo": "https://lbbc.glueup.com/resources/public/images/logo/200x100/8fbac080-bc89-4663-ac94-e881c7faa603.png",
@@ -127,7 +148,7 @@
       "about": "We are a trusted leader in property investment, procurement services, and training services. With decades of experience and a deep understanding of the industries we serve, we deliver innovative solutions that enable businesses to thrive. Our team of experts combines cutting-edge strategies, global partnerships, and local insights to ensure success for each of our clients. Whether you are seeking to invest, streamline procurement processes, or elevate your team’s capabilities, JSIL is committed to delivering results that align with your objectives."
     },
     {
-      "name": "kashadah & Co",
+      "name": "Kashadah & Co",
       "sector": "Financial Services",
       "logo": "https://lbbc.glueup.com/resources/public/images/logo/200x100/060cdfab-5bb0-41d1-9f16-d7ba121c6ca7.png",
       "website": "https://www.kashadah.com",
@@ -154,6 +175,13 @@
       "about": "Petroleum Research Center (PRC) was established in 1977 as the technical arm of the National Oil Corporation (NOC) to provide reliable laboratory testing services and studies which assist in increasing the productivity of the industry in the region.Therefore, PRC consists of over 40 laboratories specializing in different branches of the petroleum sector (upstream & downstream activities) and employs more than 400 competent personnel whom twenty five percent of them have professional and academic degrees in order to provide high quality Laboratory testing services and technical studies in the fields of exploration, reservoir exploitation, oil and gas processing, geological & geophysical data management and a wide range of services in environmental monitoring.In addition to the technical departments, the PRC as shown in the organization chart, consists of four supporting departments working together to achieve PRC goals.In order to provide high quality services to our customers, the PRC granted ISO 17025 which guarantees and increases the accuracy and reliability of the tests and calibration, and also committed to documenting, implementing and maintaining a quality management system based on ISO 9001:2000"
     },
     {
+      "name": "Prior + Partners Ltd",
+      "sector": "Urban Planning",
+      "logoUpload": "/images/P+P_logo_RGB_black.jpg",
+      "website": "https://www.priorandpartners.com/",
+      "about": "We integrate masterplanning, planning and economics to unlock the potential of places and communities around the globe.\n\nWe do this by:\n\nBeing culturally curious: We approach every project with open and curious minds. Beginning with extensive research, we get on the ground, engage, listen, and collaborate with the people and cultures unique to each place we work.\n\nWhether in Bhutan or Birmingham, California or Colchester, we’re always interested in how people live today and how they will thrive in the places and cities of the future. By immersing ourselves in diverse perspectives, traditions, and customs, we learn new and better ways of improving people’s lives.\n\nElevating nature and heritage: Our projects begin with understanding the environmental and cultural heritage in a place. We design places for communities, where local history, landscapes, and ecosystems are integral to ensuring biodiversity and human wellbeing.\n\nBy safeguarding and integrating culture and heritage, we reinforce a sense of collective identity and memory while unlocking new economic opportunities. By enhancing and conserving nature, we increase resilience against climate change and enable regions to adapt to future environmental challenges.\n\nChampioning long-term stewardship: We always anticipate the need for long-term place stewardship, recognising that strategies, plans and masterplans unfold over many years, long after our initial role has ended.\n\nSuccessful places need more than good design. They need policy, investment, and compelling visions that can be owned and carried forward by clients and communities. Through harnessing these tools, our work helps local leaders and custodians to focus delivery well into the future and gives them confidence and flexibility required so they can navigate the journey ahead.\n\nGetting things done with tenacity: Everything we do is underpinned by determination to see our projects realised, and in the face of inevitable challenges and constraints, we are fully committed.\n\nThe work we do is multidimensional and long-term, often requiring significant investment and commitment from our clients. We match that dedication with our persistence in finding solutions that are deliverable, politically supported, championed locally, and achieve the best possible outcomes for our clients, partners, and communities we work with."
+    },
+    {
       "name": "PROMERGON",
       "sector": "Energy",
       "logo": "https://lbbc.glueup.com/resources/public/images/logo/200x100/d3892d72-e364-43a9-bfa2-8f0985bbe389.png",
@@ -167,7 +195,14 @@
       "about": "Ribat International is a Libya-based security and risk management provider delivering protective security, static and mobile operations, travel risk management, and crisis response. Alongside security, we provide integrated operational support including logistics, manpower, visa and travel coordination, and procurement. Every service is delivered under one protective framework, enabling international organisations to enter, establish, and sustain operations in Libya with safety and continuity."
     },
     {
-      "name": "Safe group investment holding company",
+      "name": "Rowad Elmemar",
+      "sector": "Construction",
+      "logoUpload": "/images/RM-LOGO-white-background-1.png",
+      "website": "https://www.rowad-elmemar.ly",
+      "about": "Rowad Elememar is general contracting company and is considered to be one of the biggest piling contractors in Libya that specializes in the construction of piling foundations and ground improvements."
+    },
+    {
+      "name": "Safe Group Investment Holding Company",
       "sector": "Investment",
       "logo": "https://lbbc.glueup.com/resources/public/images/logo/200x100/cd2a70c8-baa9-45f0-ba28-3b4da80d1f66.png",
       "website": "https://www.sgih.ly",
@@ -209,11 +244,25 @@
       "about": "Consultancy & Training"
     },
     {
+      "name": "Toyota Libya Company (F Z C)",
+      "sector": "Automotive",
+      "logoUpload": "/images/Toyota Libya.jpg",
+      "website": "https://toyota.ly/",
+      "about": "Toyota Libya F.Z.C. was established in Misurata Free Zone in 2010 as an exclusive distributor of Toyota products such as vehicles and spare parts for the Libyan market."
+    },
+    {
       "name": "Trouvay & Cauvin Limited",
       "sector": "Energy",
       "logo": "https://lbbc.glueup.com/resources/public/images/logo/200x100/e7a4005e-dc92-419e-9f7e-95f998cc9573.png",
       "website": "https://www.trouvaycauvin.com/",
       "about": "TROUVAY & CAUVIN Ltd is a wholly owned subsidiary of the TROUVAY & CAUVIN Group and accesses the global facilities of the Group.THESE INCLUDE:Huge stocks of pipes, fittings, flanges and valvesValve Actuation and Modification CenterLarge areas for consolidation and processing of piping materialAdvanced Supply Chain Management:-TROUVAY & CAUVIN believes that compliance to customer specification is the essence of supply. This is critical for clients in all industries using T&C products, and customers can rely upon the commitment and expertise of the T&C Group in supply chain management, contract review, quality control, project management and logistics.The UK Office has an experienced and professional team, many of whom have been in the industry for up to 30 years and can provide a wealth of technical and commercial knowledge when working on large project packages. We are equally skilled at supplying products to the UK domestic market, working closely with a well established supply chain.Our customers can count on T&C’s unique expertise to deliver, innovate and provide reliable solutions in the most challenging conditions."
+    },
+    {
+      "name": "Viridien ",
+      "sector": "Energy",
+      "logo": "https://lbbc.glueup.com/resources/public/images/logo/200x100/e6cb4643-86e2-4933-a830-0fc9100f4fe8.png",
+      "website": "https://www.viridiengroup.com/",
+      "about": "Viridien, formerly known as CGG, is a global leader in advanced technology, digital solutions, and Earth data—driving innovation at the intersection of science and sustainability. With over 90 years of heritage, beginning as Compagnie Générale de Géophysique (CGG), we remain at the forefront of subsurface understanding and geoscience advancement.\n\nIn 2004, CGG was awarded exclusive rights by Libya’s National Oil Corporation (NOC) to carry out a comprehensive seismic survey across Libya’s entire offshore acreage. This landmark program included 2D seismic, gravimetric, and magnetic data acquisition spanning approximately 38,000 km of both licensed and open blocks. It resulted in the first large-scale, high-resolution offshore seismic dataset acquired in Libya in more than two decades—laying the foundation for the country’s renewed offshore exploration efforts. \n\nToday, as Viridien, we look forward to returning to Libya to support the next phase of energy development. Through our cutting-edge digital platforms, Earth data solutions, and proven expertise, we are committed to unlocking the full exploration potential of Libya’s onshore and offshore basins—responsibly and sustainably. As a UK based company, we are hoping to be active participants in Libya British Business Council's activities to promote trade."
     },
     {
       "name": "Vitol SA",
@@ -439,11 +488,6 @@
       "logo": "https://lbbc.glueup.com/resources/public/images/logo/200x100/3dab1abc-fd09-47ff-80e2-cdb4d218038c.png",
       "website": "https://www.eversheds-sutherland.com",
       "about": "As a global top 10 law practice, Eversheds Sutherland provides legal advice and solutions to an international client base which includes some of the world’s largest multinationals."
-    },
-    {
-      "name": "Foreign, Commonwealth & Development Office",
-      "sector": "Other",
-      "logo": "https://lbbc.glueup.com/resources/public/images/logo/200x100/401aa56d-11ab-42c1-b6a2-1dc508bc6c1a.png"
     },
     {
       "name": "FS Legal Services",
