@@ -3,6 +3,7 @@ import { useNavigate } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Search, X, ArrowRight, Building2, Calendar, Newspaper, FileText, Hash } from 'lucide-react';
 import { newsData } from '../data/news';
+import { loadMembers } from '../utils/members';
 
 type ResultKind = 'page' | 'member' | 'event' | 'news';
 
@@ -81,12 +82,9 @@ export const CommandPalette = ({ isOpen, onClose }: Props) => {
   useEffect(() => {
     if (!isOpen) return;
     if (members.length === 0) {
-      fetch('/data/members.json')
-        .then(r => r.ok ? r.json() : null)
-        .then(data => {
-          if (!data) return;
-          const all = [...(data.council || []), ...(data.corporate || [])];
-          setMembers(all.map((m: any) => ({
+      loadMembers()
+        .then(({ council, corporate }) => {
+          setMembers([...council, ...corporate].map((m) => ({
             id:       m.id,
             kind:     'member' as ResultKind,
             title:    m.name,

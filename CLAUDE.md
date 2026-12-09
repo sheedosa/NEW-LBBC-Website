@@ -38,11 +38,23 @@ Still on the July snapshot: the home page council ticker and the site search (Ct
 Do not re-enable scraping or work around the bot check. The durable fix is GlueUp's official API
 (`organization/:orgId/membershipDirectory/corporateMemberships`), requested via LBBC's account manager.
 
+## 2026-12-09 (later) — split layout back, member list editable in Pages CMS
+Owner's decision: keep the Council / Corporate split AND show the latest members now.
+- `/members` shows Council then Corporate again (own search + sector filter each, no Individual list).
+- `public/data/members.json` is now edited by LBBC staff in Pages CMS → "Member List". It is the
+  source of truth for the Members page, the home council ticker and site search until GlueUp API
+  access exists. Staff must keep it in step with GlueUp by hand.
+- All three views read it through `src/utils/members.ts`, which skips blank rows, removes
+  duplicates (Council wins), tolerates missing fields and prefers an uploaded logo.
+  Tested with: current file, a CMS-style save with dropped/extra fields, an empty file, a failed load.
+- Do not run the old scraper workflow: a successful run would overwrite the hand-edited list.
+
 ## Waiting on the owner
 - GlueUp API access (LBBC to request). Then: daily sync with validation, council/corporate from
   GlueUp's membership type, and the split Members layout can return.
 - LBBC can hide Individual members from the public directory in GlueUp → Membership Settings →
   Membership Directory.
 - Arabic text for labels added in November 2026 (they show in English for now).
-- Member data is a snapshot from 3 July 2026 (`public/data/members.json`); GlueUp blocks the scraper.
+- The member list started from the 3 July 2026 snapshot; LBBC to add/remove companies and confirm
+  Council vs Corporate in Pages CMS (e.g. Ajwad Almohrekat; Eversheds Sutherland, Global CCI, Murzuq Oil).
 - Not yet tested with real users.

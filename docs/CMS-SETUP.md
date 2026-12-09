@@ -19,7 +19,8 @@ live on **https://lbbc.org.uk** in about a minute.
 | 🏠 **Home Page** | Hero slides (images + button links) and all home hero wording. |
 | ℹ️ **About Page** | Leadership team, Board of Directors (photos + bios), partner logos, and all About wording. |
 | 📅 **Events Page** | Sponsor logos and the page wording. *Event listings themselves update automatically from GlueUp.* |
-| 👥 **Members Page** | Page wording only. *The member list is GlueUp's live directory, so it updates by itself when you change a member in GlueUp.* |
+| 👥 **Members Page** | Page wording only. |
+| 👥 **Member List (Council & Corporate)** | The companies on the Members page, the home page council logos and site search. Two lists: **Council Members** and **Corporate Members**. To add a company: open the right list, **Add an item**, fill in the name, sector, logo (upload), website and description, then **Save**. To move a company between Council and Corporate, delete it from one list and add it to the other. *When a member joins or leaves in GlueUp, update it here too.* |
 | 💼 **Membership Page** | Prices, apply links, tier descriptions, FAQs, and governance policies. |
 | 📚 **Resources Page** | Downloadable guides/documents and the photo-album gallery. |
 | ✉️ **Contact Page** | Contact page wording and form labels. |

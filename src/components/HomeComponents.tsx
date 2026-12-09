@@ -6,6 +6,7 @@ import { useLanguage } from '../context/LanguageContext';
 import { GlueUpWidget } from './GlueUpWidget';
 import { SectionLink } from './SectionLink';
 import { partners } from '../config';
+import { loadMembers } from '../utils/members';
 
 export const MemberDirectory = () => {
   const { t, language } = useLanguage();
@@ -14,14 +15,9 @@ export const MemberDirectory = () => {
   const [isLoading, setIsLoading] = useState(true);
 
   useEffect(() => {
-    fetch('/data/members.json')
-      .then(r => r.ok ? r.json() : null)
-      .then(data => {
-        if (data) {
-          // Home page shows Council members only (corporate members live on /members).
-          setMembers((data.council || []).filter((m: any) => m.logo));
-        }
-      })
+    // Home page shows Council members only (corporate members live on /members).
+    loadMembers()
+      .then(({ council }) => setMembers(council.filter((m) => m.logo)))
       .catch(() => {})
       .finally(() => setIsLoading(false));
   }, []);
