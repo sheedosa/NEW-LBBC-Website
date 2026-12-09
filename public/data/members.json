@@ -318,9 +318,16 @@
     {
       "name": "Ahmed Ghattour & Co",
       "sector": "Accounting",
-      "logo": "https://lbbc.glueup.com/resources/public/images/logo/200x100/237c140f-b6b6-4475-9d1c-804a76021d08.png",
+      "logoUpload": "/images/ACG Logo.png",
       "website": "https://www.ghattour.com",
-      "about": "Ahmed Ghattour & Co. is a recognized as a member of several institution such as: the Libyan Accounting Association, The Arab organization for Certified Public Accountants, UAE Accountants and Auditors Association, Expert before the Libya courts, also licensed as Legal Auditor & Accountant at The Libyan central bank, Insurance control and supervisory board and recognized as Legal Auditor & Accountant at Libyan Stock Market.The firm’s services offered fall under the same five main categories:Assurance ServicesTax ServicesAccounting ServicesAdvisory Services"
+      "about": "Ahmed Ghattour & Co. is a recognized as a member of several institution such as: the Libyan Accounting Association, The Arab Organization for Certified Public Accountants, UAE Accountants and Auditors Association, Expert before the Libya courts, also licensed as Legal Auditor & Accountant at The Libyan Central Bank, Insurance Control and Supervisory Board and recognized as Legal Auditor & Accountant at Libyan Stock Market.\n\nThe firm’s services offered fall under the same five main categories: Assurance Services, Tax Services, Accounting Services and Advisory Services"
+    },
+    {
+      "name": "Albaraka Insurance Company",
+      "sector": "Insurance",
+      "logoUpload": "/images/Albaraka Insurance logo.png",
+      "website": "http://albaraka-insurance.ly/",
+      "about": "In an ever-changing world, Albaraka Insurance Company stands as your fortress. We are more than just an insurance company; we are a promise of security, a commitment to your peace of mind, and a partner in your journey to success.\n\nAt Al-Barakah Insurance, we protect your present and secure your future with trust, care, and steadfast commitment. Whether you are an individual seeking to protect your family and assets, or a business aiming to reach new horizons, we are here to give you the confidence you need to achieve your goals.\n\nYour trusted partner in facing life's challenges with innovative Sharia-compliant insurance solutions."
     },
     {
       "name": "Al Motahedoon Company Chartered Accountants and Registered Auditors - LLC member firm of PwC",
