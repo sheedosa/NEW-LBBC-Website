@@ -108,9 +108,16 @@
     {
       "name": "Eltumi Partners",
       "sector": "Legal",
-      "logo": "https://lbbc.glueup.com/resources/public/images/logo/200x100/51ba2621-f1a8-42a2-b6d5-cde94ff5dc8c.png",
+      "logoUpload": "/images/Eltumi-Partners-Logo-DarkGrey-Arabic copy.jpg",
       "website": "https://eltumipartners.com/",
-      "about": "We make doing business in Libya smooth and straightforward through clear and expert legal advice for realistic solutions and commercial success. We work with companies all over the world in sectors including oil & gas, infrastructure, transport, construction, telecommunications, power generation and renewable energy.Our teamWe are a fully-fledged practice offering clients with an interest in Libya the ideal combination: breadth of industry knowledge and depth of commercial legal skills.Practice areasWe understand the market nuances in applying legal and business principles to a Libyan setting and are highly acclaimed in each of our key practice areas: Arbitration & Litigation, Corporate, Energy & Infrastructure, and Finance & Investment."
+      "about": "We make doing business in Libya smooth and straightforward through clear and expert legal advice for realistic solutions and commercial success. We work with companies all over the world in sectors including oil & gas, infrastructure, transport, construction, telecommunications, power generation and renewable energy.\n\nOur team - We are a fully-fledged practice offering clients with an interest in Libya the ideal combination: breadth of industry knowledge and depth of commercial legal skills.\n\nPractice areas - We understand the market nuances in applying legal and business principles to a Libyan setting and are highly acclaimed in each of our key practice areas: Arbitration & Litigation, Corporate, Energy & Infrastructure, and Finance & Investment."
+    },
+    {
+      "name": "Eversheds Sutherland (International) LLP",
+      "sector": "Legal",
+      "logoUpload": "/images/Eversheds_Sutherland-Secondary-k-1024x251.jpg",
+      "website": "https://www.eversheds-sutherland.com",
+      "about": "As a global top 10 law practice, Eversheds Sutherland provides legal advice and solutions to an international client base which includes some of the world’s largest multinationals."
     },
     {
       "name": "Equinor Libya AS",
@@ -499,13 +506,6 @@
       "logo": "https://lbbc.glueup.com/resources/public/images/logo/200x100/0be351aa-74b5-44a3-adf6-4a55003f118c.png",
       "website": "https://www.e-ssltd.co.uk",
       "about": "Over 35 years of experience exporting to Libya in the oil and gas sector supplying pipe, fittings, flanges, valves and many other related materials and associated equipment."
-    },
-    {
-      "name": "Eversheds Sutherland (International) LLP",
-      "sector": "Legal",
-      "logo": "https://lbbc.glueup.com/resources/public/images/logo/200x100/3dab1abc-fd09-47ff-80e2-cdb4d218038c.png",
-      "website": "https://www.eversheds-sutherland.com",
-      "about": "As a global top 10 law practice, Eversheds Sutherland provides legal advice and solutions to an international client base which includes some of the world’s largest multinationals."
     },
     {
       "name": "FS Legal Services",
