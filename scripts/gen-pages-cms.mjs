@@ -124,7 +124,7 @@ const config = {
         ] },
     ], 'LBBC event listings sync automatically from GlueUp — the page wording, sponsors and "Events to Watch" are edited here.'),
     pageEntry('directory', '👥 Members Page', [],
-      'The member list comes from the GlueUp snapshot (public/data/members.json) — only the page wording is edited here.'),
+      'The member list is GlueUp\'s live directory and updates by itself — only the page wording is edited here.'),
     pageEntry('membership', '💼 Membership Page', [
       { name: 'pricing', label: 'Prices & Apply Links', type: 'object', fields: [
         { name: 'councilUk', label: 'Council price (UK)', type: 'string' },

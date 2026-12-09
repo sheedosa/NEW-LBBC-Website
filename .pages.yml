@@ -480,7 +480,7 @@ content:
     label: 👥 Members Page
     type: file
     path: content/pages/directory.json
-    description: The member list comes from the GlueUp snapshot (public/data/members.json) — only the page wording is edited here.
+    description: The member list is GlueUp's live directory and updates by itself — only the page wording is edited here.
     fields:
       - name: en
         label: 🇬🇧 English Text

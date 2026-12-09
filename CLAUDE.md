@@ -23,7 +23,26 @@ Changed in `MemberDirectory` only: 96px → 112px on phones (+17%), 128px → 15
 Animation time per logo scaled 2s → 2.35s so the scroll speed stays the same.
 No horizontal overflow at 320, 390 or 1280px. The partners ticker is unchanged (still 96/128px).
 
+## 2026-12-09 — Members page back on GlueUp's live widget
+Measured: `public/data/members.json` last updated 3 July 2026; GlueUp answers server requests with
+a Cloudflare 403 (re-tested 9 Dec); the scrape schedule is disabled. Members added in GlueUp since
+July (e.g. Ajwad Almohrekat) were missing from the Members page.
+
+Changed: `/members` embeds GlueUp's live directory widget again (always current, no sync needed).
+The Council / Corporate split and "no Individual tab" asked for in November are on hold: they need
+data we cannot fetch reliably without GlueUp API access. Partners box kept.
+
+Still on the July snapshot: the home page council ticker and the site search (Ctrl+K) member results.
+"Council" there is a hand-typed list in `scripts/scrape-glueup.js`.
+
+Do not re-enable scraping or work around the bot check. The durable fix is GlueUp's official API
+(`organization/:orgId/membershipDirectory/corporateMemberships`), requested via LBBC's account manager.
+
 ## Waiting on the owner
+- GlueUp API access (LBBC to request). Then: daily sync with validation, council/corporate from
+  GlueUp's membership type, and the split Members layout can return.
+- LBBC can hide Individual members from the public directory in GlueUp → Membership Settings →
+  Membership Directory.
 - Arabic text for labels added in November 2026 (they show in English for now).
 - Member data is a snapshot from 3 July 2026 (`public/data/members.json`); GlueUp blocks the scraper.
 - Not yet tested with real users.
