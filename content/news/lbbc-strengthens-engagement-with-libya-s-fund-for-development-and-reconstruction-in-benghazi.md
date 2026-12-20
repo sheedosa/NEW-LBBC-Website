@@ -4,8 +4,9 @@ title: >-
   Reconstruction in Benghazi
 date: 2026-12-20
 category: INFRASTRUCTURE
+image: /images/Article 1-1.png
 imageContain: false
-headerImage: /images/Article 1.jpg
+headerImage: /images/Article 1.png
 ---
 **The Libyan British Business Council (LBBC) visited Benghazi this week, where a delegation led by Chairman Peter Millett met H.E. Eng. Belgassem Haftar, Director General of the Fund for Development and Reconstruction of Libya (FDRL), to discuss opportunities for strengthening cooperation between the Fund and the UK business community.**
 
